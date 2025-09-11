@@ -9,6 +9,12 @@ Tempo.jspa:456 [WorkAttr] gate {key: null, hasAC: true, exempt: false, hasTask: 
 [Violation] 'click' handler took 198ms
 [Violation] Forced reflow while executing JavaScript took 74ms
 
+
+
+Code:
+
+<input placeholder="" type="text" width="100%" height="40px" id="issuePickerInput" autocomplete="off" class="sc-cTQhss kEIIZq sc-lkwKjF csdTGP" value="">
+
 <img width="1882" height="946" alt="image" src="https://github.com/user-attachments/assets/4b1d98eb-a091-44f6-b0aa-13d5a64cffa1" />
 
 
