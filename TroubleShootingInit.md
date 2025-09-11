@@ -7,3 +7,5 @@ Create: warning behaviour for Administrative/DM keys stays the same.
 KTAXA: still bypassed (native behaviour only).
 
 If anything still goes weird, grab a screenshot and the single line in the console that starts with [WorkAttr] Fetching options for ... plus the immediate next 3–4 lines; that’s enough for me to pinpoint it.
+
+<img width="1862" height="933" alt="image" src="https://github.com/user-attachments/assets/c0172c10-0c53-4c6a-bceb-d3a4eb49a13c" />
