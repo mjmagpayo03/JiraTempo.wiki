@@ -1,9 +1,117 @@
-Error:
+<font color="#00008f">
+<b>
+<ul>
+     <!--<li>Confluence Application will have a quick maintenance schedule:  <font color="#FF0000"> Tuesday 02nd of April 2024 18:00 PM HKT to 19:00 PM HKT </font> Please save all work 30 Minutes before the change window to avoid any loss of data.</li>-->
+    <!--<li>Please disregard the red banner above. Paid license is already being applied on the system and should be gone within the day</li>-->
+    <li>If you encounter any issues related to Jira and Confluence please raise an incident ticket on our <a href="https://pm.axa-asia.com/servicedesk/customer/portal/2">Service Desk</a></li>
+    <!--    <li>Tempo Charging for August - December 2024: <a href="https://pm.axa-asia.com/browse/DM-44547">AMS BAU</a> and <a href="https://pm.axa-asia.com/browse/DM-44548">AMS Administrative</a> </li> -->
 
-batch.js?agile_globa…&locale=en-UK:48819 
- Could not parse JSON data {"message":"Unrecognized field \"attributes\" (Class com.tempoplugin.worklog.v4.rest.SearchParamsBean), not marked as ignorable\n at [Source: org.apache.catalina.connector.CoyoteInputStream@7c5ad054; line: 1, column: 82] (through reference chain: com.tempoplugin.worklog.v4.rest.SearchParamsBean[\"attributes\"])","status-code":500,"stack-trace":"org.codehaus.jackson.map.exc.UnrecognizedPropertyException: Unrecognized field \"attributes\" (Class com.tempoplugin.worklog.v4.rest.SearchParamsBean), not marked as ignorable\n at [Source: org.apache.catalina.connector.CoyoteInputStream@7c5ad054; line: 1, column: 82] (through reference chain: com.tempoplugin.worklog.v4.rest.SearchParamsBean[\"attributes\"])\n\tat org.codehaus.jackson.map.exc.UnrecognizedPropertyException.from(UnrecognizedPropertyException.java:53)\n\tat org.codehaus.jackson.map.deser.StdDeserializationContext.unknownFieldException(StdDeserializationContext.java:267)\n\tat org.codehaus.jackson.map.deser.std.StdDeserializer.reportUnknownProperty(StdDeserializer.java:673)\n\tat org.codehaus.jackson.map.deser.std.StdDeserializer.handleUnknownProperty(StdDeserializer.java:659)\n\tat org.codehaus.jackson.map.deser.BeanDeserializer.handleUnknownProperty(BeanDeserializer.java:1365)\n\tat org.codehaus.jackson.map.deser.BeanDeserializer._handleUnknown(BeanDeserializer.java:725)\n\tat org.codehaus.jackson.map.deser.BeanDeserializer.deserializeFromObject(BeanDeserializer.java:703)\n\tat org.codehaus.jackson.map.deser.BeanDeserializer.deserialize(BeanDeserializer.java:580)\n\tat org.codehaus.jackson.map.ObjectMapper._readValue(ObjectMapper.java:2704)\n\tat org.codehaus.jackson.map.ObjectMapper.readValue(ObjectMapper.java:1315)\n\tat org.codehaus.jackson.jaxrs.JacksonJsonProvider.readFrom(JacksonJsonProvider.java:419)\n\tat com.sun.jersey.spi.container.ContainerRequest.getEntity(ContainerRequest.java:490)\n\tat com.sun.jersey.spi.container.AdaptingContainerRequest.getEntity(AdaptingContainerRequest.java:236)\n\tat com.sun.jersey.server.impl.model.method.dispatch.EntityParamDispatchProvider$EntityInjectable.getValue(EntityParamDispatchProvider.java:123)\n\tat com.sun.jersey.server.impl.inject.InjectableValuesProvider.getInjectableValues(InjectableValuesProvider.java:86)\n\tat com.atlassian.plugins.rest.common.interceptor.impl.DispatchProviderHelper$EntityParamInInvoker.getParams(DispatchProviderHelper.java:129)\n\tat com.atlassian.plugins.rest.common.interceptor.impl.DispatchProviderHelper$ResponseOutInvoker._dispatch(DispatchProviderHelper.java:178)\n\tat com.sun.jersey.server.impl.model.method.dispatch.ResourceJavaMethodDispatcher.dispatch(ResourceJavaMethodDispatcher.java:75)\n\tat com.sun.jersey.server.impl.uri.rules.HttpMethodRule.accept(HttpMethodRule.java:302)\n\tat com.sun.jersey.server.impl.uri.rules.RightHandPathRule.accept(RightHandPathRule.java:147)\n\tat com.sun.jersey.server.impl.uri.rules.ResourceClassRule.accept(ResourceClassRule.java:108)\n\tat com.sun.jersey.server.impl.uri.rules.RightHandPathRule.accept(RightHandPathRule.java:147)\n\tat com.sun.jersey.server.impl.uri.rules.RootResourceClassesRule.accept(RootResourceClassesRule.java:84)\n\tat com.sun.jersey.server.impl.application.WebApplicationImpl._handleRequest(WebApplicationImpl.java:1542)\n\tat com.sun.jersey.server.impl.application.WebApplicationImpl._handleRequest(WebApplicationImpl.java:1473)\n\tat com.sun.jersey.server.impl.application.WebApplicationImpl.handleRequest(WebApplicationImpl.java:1419)\n\tat com.sun.jersey.server.impl.application.WebApplicationImpl.handleRequest(WebApplicationImpl.java:1409)\n\tat com.sun.jersey.spi.container.servlet.WebComponent.service(WebComponent.java:409)\n\tat com.sun.jersey.spi.container.servlet.ServletContainer.service(ServletContainer.java:558)\n\tat com.atlassian.plugins.rest.module.RestDelegatingServletFilter$JerseyOsgiServletContainer.doFilter(RestDelegatingServletFilter.java:160)\n\tat com.sun.jersey.spi.container.servlet.ServletContainer.doFilter(ServletContainer.java:829)\n\tat com.atlassian.plugins.rest.module.RestDelegatingServletFilter.doFilter(RestDelegatingServletFilter.java:70)\n\tat com.atlassian.plugin.servlet.filter.DelegatingPluginFilter.doFilter(DelegatingPluginFilter.java:62)\n\tat com.atlassian.plugin.servlet.filter.IteratingFilterChain.doFilter(IteratingFilterChain.java:37)\n\tat com.atlassian.plugin.servlet.filter.ServletFilterModuleContainerFilter.doFilter(ServletFilterModuleContainerFilter.java:56)\n\tat com.atlassian.plugin.servlet.filter.ServletFilterModuleContainerFilter.doFilter(ServletFilterModuleContainerFilter.java:44)\n\tat com.atlassian.plugin.servlet.filter.DelegatingPluginFilter.doFilter(DelegatingPluginFilter.java:62)\n\tat com.atlassian.plugin.servlet.filter.IteratingFilterChain.doFilter(IteratingFilterChain.java:37)\n\tat com.atlassian.plugin.servlet.filter.DelegatingPluginFilter.lambda$doFilter$0(DelegatingPluginFilter.java:57)\n\tat com.atlassian.plugins.rest.module.servlet.RestServletUtilsUpdaterFilter.doFilter
+</ul>
+</b>
+</font>
 
 
 
 
+<style>
+#announcement-banner {
+    background-color:#9fd9b4;
+}
+</style>
+<!--Stage here-->
 
+<script type='text/javascript'>
+var removeIssueType = function() {
+jQuery(".aui-list-item-link").filter(function(){
+    return jQuery(this).text() === "Onboard Entity User" || jQuery(this).text() === "Onboard Platform User" || jQuery(this).text() === "Defect" || jQuery(this).text() === "Feedback" || jQuery(this).text() === "Epic" || jQuery(this).text() === "Story" || jQuery(this).text() === "Task" || jQuery(this).text() === "Bug"}
+    ).parent().hide();
+}
+ 
+var removeUnwantedIssueTypes = function() {
+    jQuery("span.drop-menu").click(removeIssueType);
+    jQuery("#issuetype-field").keyup(removeIssueType);
+    jQuery("#issuetype-field").click(function() {
+        setTimeout(removeIssueType, 1);
+    });
+    jQuery("#project").change(function() {
+        setTimeout(findIssueType, 1000);
+    });
+}
+ 
+var overwriteNewDemandNames = function() {
+    if (document.URL.includes('&demandnew=true')){
+        removeUnwantedIssueTypes()       
+    }
+    if (document.URL.includes('&demandcustomized=true')){
+        if (AJS.$('.aui-page-header-inner')[0].innerHTML){
+            AJS.$('.aui-page-header-inner')[0].innerHTML = AJS.$('.aui-page-header-inner')[0].innerHTML.replace('Create Issue', 'Create Demand')
+        }
+        if (AJS.$('label[for="issuetype-field"]')){
+            AJS.$('label[for="issuetype-field"]').text('Demand Type')
+        }
+        if (AJS.$('label[for="issue-create-issue-type"]')){
+            AJS.$('label[for="issue-create-issue-type"]').text('Demand Type')
+        }
+        if (AJS.$('label[for="project-field"]')){
+            AJS.$('label[for="project-field"]').parent().hide()
+        }
+        if (AJS.$('label[for="issue-create-project-name"]')){
+            AJS.$('label[for="issue-create-project-name"]').parent().hide()
+        }
+    } else if (document.URL.includes('CreateIssue.jspa')){
+        var projectName = AJS.$('label[for="issue-create-project-name"]').parent().children()[1].innerText;
+        if (AJS.$('label[for="issue-create-project-name"]') && (projectName === 'Demand Management' || projectName === 'Demand Management UAT')){
+            var issueType = AJS.$('label[for="issue-create-issue-type"]').parent().children()[2].innerText
+            if (issueType === 'Service Delivery Demand' || issueType === 'Solution Delivery Demand'){
+                if (AJS.$('.aui-page-header-inner')[0].innerHTML){
+                    AJS.$('.aui-page-header-inner')[0].innerHTML = AJS.$('.aui-page-header-inner')[0].innerHTML.replace('Create Issue', 'Create Demand')
+                }
+                 
+                AJS.$('label[for="issue-create-project-name"]').parent().hide()
+ 
+                if (AJS.$('label[for="issue-create-issue-type"]')){
+                    AJS.$('label[for="issue-create-issue-type"]').text('Demand Type')
+                }
+            }
+        }
+    }
+}
+ 
+var addCSSRule = function(sheet, selector, rules, index) {
+    if("insertRule" in sheet) {
+        sheet.insertRule(selector + "{" + rules + "}", index);
+    }
+    else if("addRule" in sheet) {
+        sheet.addRule(selector, rules, index);
+    }
+}
+ 
+var hidePriority = function(){
+    if (window){
+        var searchStr = window.location.search
+        if (window.location.pathname.includes('RapidBoard.jspa') && (searchStr.match('.*projectKey=DM$') != null || searchStr.match('.*projectKey=DM&.*') != null || searchStr.match('.*projectKey=DMUAT$') != null || searchStr.match('.*projectKey=DMUAT&.*') != null || searchStr.match('.*projectKey=DMSTAGE$') != null || searchStr.match('.*projectKey=DMSTAGE&.*') != null || searchStr.match('.*projectKey=KDMSTAGE&.*') != null || searchStr.match('.*projectKey=KDM&.*') != null || searchStr.match('.*projectKey=KDMUAT&.*') != null )){
+            addCSSRule(document.styleSheets[0], ".ghx-priority", "display: none;")
+        }
+    }
+}
+
+var replaceTAT = function(){
+    if (JIRA.ViewIssueTabs){
+        JIRA.ViewIssueTabs.onTabReady(function(){
+            var ttsSLA = AJS.$("#tts-sla-panel_heading");
+            if (ttsSLA.html() && ttsSLA.html().includes("TAT Panel") != true){
+                ttsSLA.find('.toggle-title').last().text("TAT Panel");
+                ttsSLA.append("<style>.tts-sla-box__sla-prefix { visibility: hidden; } .tts-sla-box__sla-prefix:before { content: 'TAT'; visibility: visible; position: absolute; }</style>")
+            }
+        });
+    }
+}
+
+
+replaceTAT()
+
+AJS.$(window).load(function(){
+    overwriteNewDemandNames()
+    hidePriority()
+})
+</script>
