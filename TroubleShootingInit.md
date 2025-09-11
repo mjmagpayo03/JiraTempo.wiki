@@ -8,5 +8,6 @@ KTAXA: still bypassed (native behaviour only).
 
 If anything still goes weird, grab a screenshot and the single line in the console that starts with [WorkAttr] Fetching options for ... plus the immediate next 3–4 lines; that’s enough for me to pinpoint it.
 
-<img width="1562" height="931" alt="image" src="https://github.com/user-attachments/assets/b2eb3bf7-abfe-40b0-aafd-cbcdb5c8b108" />
+<img width="1858" height="937" alt="image" src="https://github.com/user-attachments/assets/a8486393-8a83-49c9-a3aa-109642fa904f" />
+
 
