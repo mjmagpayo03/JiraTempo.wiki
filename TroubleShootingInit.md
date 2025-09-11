@@ -7,3 +7,16 @@ Tempo.jspa:474 [WorkAttr] gate {key: 'DM-41260', hasAC: false, exempt: false, ha
 
 
 <button class="sc-jqUVSM fHfBhB" height="default" data-state="not-active" name="submitWorklogButton" type="button"><span class="sc-kDDrLX enwQRi"><span class="sc-iqcoie eiXDSm">Log Time</span></span></button>
+
+
+// 1) Issue key as parsed:
+(() => extractIssueKey(document.querySelector('#worklogForm')))()
+
+// 2) Button state dump:
+(() => {
+  const b = document.querySelector('#worklogForm [name="submitWorklogButton"]');
+  return { outer: b?.outerHTML, disabledProp: b?.disabled };
+})()
+
+// 3) Gate snapshot:
+S.lastIssueKey; S.selection;
