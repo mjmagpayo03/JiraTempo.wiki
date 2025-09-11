@@ -20,3 +20,13 @@ Tempo.jspa:474 [WorkAttr] gate {key: 'DM-41260', hasAC: false, exempt: false, ha
 
 // 3) Gate snapshot:
 S.lastIssueKey; S.selection;
+
+
+
+
+(() => extractIssueKey(document.querySelector('#worklogForm')))()
+null
+(() => { const b = document.querySelector('#worklogForm [name="submitWorklogButton"]'); return { outer: b?.outerHTML, disabledProp: b?.disabled }; })()
+{outer: undefined, disabledProp: undefined}
+S.lastIssueKey; S.selection;
+null
