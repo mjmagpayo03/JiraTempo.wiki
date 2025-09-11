@@ -1,32 +1,11 @@
-<img width="1888" height="927" alt="image" src="https://github.com/user-attachments/assets/2731a4cb-95b8-4887-90c2-4c07370b45ca" />
+<img width="1305" height="837" alt="image" src="https://github.com/user-attachments/assets/5a7d00a3-a506-4e6a-b4fe-2c8f3760a4d9" />
+Take a look at the screenshot attached.
+Focus on DM-41281 (One with 'TEST') description and another one with 'Working on issue DM-41281').
 
+If I edit the DM-41281 with 'TEST' Description, the Task shows Project Tasks + the BAU preselected value Screenshot:
 
-[WorkAttr] ▶ Fetching options for DM-41260
-Tempo.jspa:474 [WorkAttr] JSONP callback (21) [{…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}, {…}]
-Tempo.jspa:474 [WorkAttr] gate {key: 'DM-41260', hasAC: false, exempt: false, hasTask: false, block: true}
+<img width="747" height="762" alt="image" src="https://github.com/user-attachments/assets/71135ca9-93fe-4ee7-9471-bca654906b18" />
 
-
-<button class="sc-jqUVSM fHfBhB" height="default" data-state="not-active" name="submitWorklogButton" type="button"><span class="sc-kDDrLX enwQRi"><span class="sc-iqcoie eiXDSm">Log Time</span></span></button>
-
-
-// 1) Issue key as parsed:
-(() => extractIssueKey(document.querySelector('#worklogForm')))()
-
-// 2) Button state dump:
-(() => {
-  const b = document.querySelector('#worklogForm [name="submitWorklogButton"]');
-  return { outer: b?.outerHTML, disabledProp: b?.disabled };
-})()
-
-// 3) Gate snapshot:
-S.lastIssueKey; S.selection;
-
-
-
-
-(() => extractIssueKey(document.querySelector('#worklogForm')))()
-null
-(() => { const b = document.querySelector('#worklogForm [name="submitWorklogButton"]'); return { outer: b?.outerHTML, disabledProp: b?.disabled }; })()
-{outer: undefined, disabledProp: undefined}
-S.lastIssueKey; S.selection;
-null
+While if I edit the other worklog for DM-41281 with description: 'Working on issue DM-41281') I can see the right tasks:
+Screenshot:
+<img width="420" height="912" alt="image" src="https://github.com/user-attachments/assets/37b3567b-ec88-4c10-b6ce-638219cc64ef" />
