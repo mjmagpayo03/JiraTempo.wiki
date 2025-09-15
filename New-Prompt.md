@@ -767,3 +767,7 @@ tempoWorkType(httpMethod: "GET") { MultivaluedMap queryParams, String body ->
 
 <img width="1885" height="887" alt="image" src="https://github.com/user-attachments/assets/6076f0b0-b15b-4182-8ee2-ceacc02f1918" />
 
+
+<img width="1182" height="926" alt="image" src="https://github.com/user-attachments/assets/da2a7396-f9fe-43ea-a8c6-f5ea4b22e2f4" />
+
+
