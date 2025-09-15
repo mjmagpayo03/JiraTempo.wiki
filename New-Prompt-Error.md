@@ -1,19 +1,40 @@
-(()=>{
-  const last = performance.getEntriesByType('resource').slice(-5).map(e=>e.name).join('\n');
-  console.log('recent requests:\n'+last);
-})();
-Result:
-(()=>{ const last = performance.getEntriesByType('resource').slice(-5).map(e=>e.name).join('\n'); console.log('recent requests:\n'+last); })();
-VM80806:1 recent requests:
-https://pm.axa-asia.com/rest/api/2/mypermissions?issueKey=DM-50238
-https://pm.axa-asia.com/rest/api/2/myself?expand=groups
-https://pm.axa-asia.com/rest/scriptrunner/latest/custom/tempoWorkType?issueKey=DM-50238&callback=tempoWorkAttrCB_n2uqu1fos2
-https://pm.axa-asia.com/rest/tempo-timesheets/4/worklogs/695312/
-https://pm.axa-asia.com/rest/tempo-core/1/analytics/track
-undefined
+<img width="1897" height="911" alt="image" src="https://github.com/user-attachments/assets/326ed46d-eb80-48c3-984e-91f53771eb11" />
+
+Console Error: batch.js?agile_global_admin_condition=true&baseurl-check-resources=true&healthcheck-resources=true&jag=true&jaguser=true&locale=en-UK:19   PUT https://pm.axa-asia.com/rest/tempo-timesheets/4/worklogs/695313/ 500 (Internal Server Error)
 
 
-/rest/scriptrunner/latest/custom/tempoWorkType?issueKey=DM-50238&callback=cb
+Request URL
+https://pm.axa-asia.com/rest/tempo-timesheets/4/worklogs/695313/
+Request Method
+PUT
+Status Code
+500 Internal Server Error
+Remote Address
+100.74.69.116:443
+Referrer Policy
+strict-origin-when-cross-origin
 
 
-cb({"values":[{"key":"BAU","value":"BAU-LOA-Production Support"},{"key":"BAU","value":"BAU-LOA-Incident Management"},{"key":"BAU","value":"BAU-LOA-Change & Deployment Management"},{"key":"BAU","value":"BAU-LOA-Release & Environment Management"},{"key":"BAU","value":"BAU-LOA-Service Management"},{"key":"BAU","value":"BAU-LOA-Problem Management"},{"key":"BAU","value":"BAU-LOA-Executive Managementt"},{"key":"BAU","value":"BAU-LOA-Batch Management"},{"key":"BAU","value":"BAU-Operational Activities"},{"key":"BAU","value":"BAU-Project Support"},{"key":"BAU","value":"BAU-Meetings"},{"key":"BAU","value":"BAU-People Management"},{"key":"BAU","value":"BAU-Adhoc Activities"},{"key":"BAU","value":"BAU-Reports & Analytics"},{"key":"BAU","value":"BAU-Training"},{"key":"BAU","value":"BAU-Pending Activity Code"}]})
+
+{originId: 695313, started: "2025-09-17T00:00:00.000", timeSpentSeconds: 14400, originTaskId: "951010",…}
+attributes
+: 
+{Task: "BAU-Operational Activities"}
+includeNonWorkingDays
+: 
+false
+originId
+: 
+695313
+originTaskId
+: 
+"951010"
+remainingEstimate
+: 
+0
+started
+: 
+"2025-09-17T00:00:00.000"
+timeSpentSeconds
+: 
+14400
