@@ -1,26 +1,26 @@
 1. Find the dialog
-function __testBlock() {
-  const f = document.querySelector('#worklogForm');
-  if(!f) return 'form not found';
-  const sel = f.querySelector('#custom-workattr-select');
-  const warn = f.querySelector('#custom-workattr-warning');
-  const hasTask = !!(sel && sel.value);
-  const showWarn = !!(warn && getComputedStyle(warn).display !== 'none');
-  const block = showWarn || !hasTask;
+(() => {
+  // Start from our custom select, climb to the dialog container, then find the primary button
+  const sel  = document.querySelector('#custom-workattr-select');
+  if (!sel) return 'select not found';
+  const dlg  = sel.closest('[role="dialog"], .aui-dialog2, [data-testid*="dialog"], [data-test-id*="dialog"]') || document.querySelector('[role="dialog"]');
+  if (!dlg) return 'dialog root not found';
 
-  const btn = [...f.querySelectorAll('button')]
-    .find(b=>/^(log time|update)$/i.test((b.textContent||'').trim())) 
-    || f.querySelector('button[name="submitWorklogButton"]');
+  const btn = [...dlg.querySelectorAll('button, [role="button"]')]
+    .find(b => /^(log time|update)$/i.test((b.textContent || '').trim()));
 
-  if(!btn) return 'button not found';
-
-  btn.disabled = block;
-  btn.setAttribute('data-state', block?'not-active':'active');
-  btn.setAttribute('aria-disabled', String(block));
-  btn.classList.toggle('workattr-disabled-btn', block);
-  return {block, hasTask, showWarn, disabled: btn.disabled};
-}
-__testBlock();
+  if (!btn) return 'dialog button not found';
+  btn.style.outline = '3px solid #f90'; // visually confirm target
+  return {
+    found: true,
+    text: btn.textContent.trim(),
+    inForm: !!btn.closest('#worklogForm'),
+    hasName: btn.hasAttribute('name'),
+    nameAttr: btn.getAttribute('name') || null,
+    state: btn.getAttribute('data-state'),
+    disabled: btn.disabled
+  };
+})();
 
 
 2. Force disable:
