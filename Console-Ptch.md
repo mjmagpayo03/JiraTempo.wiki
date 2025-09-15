@@ -75,4 +75,25 @@ b && mo.observe(b, {attributes:true, attributeFilter:['disabled','data-state','c
 
 6. document.querySelectorAll('#worklogForm button[name="submitWorklogButton"]').length
 
-7. 
+7. function __testBlock() {
+  const f = document.querySelector('#worklogForm');
+  if(!f) return 'form not found';
+  const sel = f.querySelector('#custom-workattr-select');
+  const warn = f.querySelector('#custom-workattr-warning');
+  const hasTask = !!(sel && sel.value);
+  const showWarn = !!(warn && getComputedStyle(warn).display !== 'none');
+  const block = showWarn || !hasTask;
+
+  const btn = [...f.querySelectorAll('button')]
+    .find(b=>/^(log time|update)$/i.test((b.textContent||'').trim())) 
+    || f.querySelector('button[name="submitWorklogButton"]');
+
+  if(!btn) return 'button not found';
+
+  btn.disabled = block;
+  btn.setAttribute('data-state', block?'not-active':'active');
+  btn.setAttribute('aria-disabled', String(block));
+  btn.classList.toggle('workattr-disabled-btn', block);
+  return {block, hasTask, showWarn, disabled: btn.disabled};
+}
+__testBlock();
