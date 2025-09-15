@@ -759,3 +759,7 @@ tempoWorkType(httpMethod: "GET") { MultivaluedMap queryParams, String body ->
         .header("Pragma", "no-cache")
         .build()
 }
+
+
+
+<img width="1915" height="932" alt="image" src="https://github.com/user-attachments/assets/17a3af41-ab57-4765-8664-166e96fd788e" />
