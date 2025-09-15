@@ -1,4 +1,4 @@
-
+<button class="sc-jqUVSM fHfBhB" height="default" data-state="not-active" name="submitWorklogButton" type="button"><span class="sc-kDDrLX enwQRi"><span class="sc-iqcoie eiXDSm">Log Time</span></span></button>
 <img width="1490" height="887" alt="image" src="https://github.com/user-attachments/assets/32746375-b6ec-4a82-9154-25e11f269225" />
 Console Error: batch.js?agile_global_admin_condition=true&baseurl-check-resources=true&healthcheck-resources=true&jag=true&jaguser=true&locale=en-UK:19   POST https://pm.axa-asia.com/rest/tempo-timesheets/4/worklogs/ 404 (Not Found)
 
